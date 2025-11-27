@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
+<<<<<<< HEAD
         <title>90&#39;s blog</title>
         <link>https://jolinis90.github.io/hugoweb/</link>
         <description>Recent content on 90&#39;s blog</description>
+=======
+        <title>Example Site</title>
+        <link>https://jolinis90.github.io/hugoweb/</link>
+        <description>Recent content on Example Site</description>
+>>>>>>> 0a4990a43b509cc51e2fc7bda1673dcaaa307025
         <generator>Hugo -- gohugo.io</generator>
         <language>en</language>
         <copyright>Example Person</copyright>
@@ -53,6 +59,7 @@
 </description>
         </item>
         <item>
+<<<<<<< HEAD
         <title></title>
         <link>https://jolinis90.github.io/hugoweb/p/</link>
         <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
@@ -212,6 +219,8 @@
 &lt;/div&gt;</description>
         </item>
         <item>
+=======
+>>>>>>> 0a4990a43b509cc51e2fc7bda1673dcaaa307025
         <title>Links</title>
         <link>https://jolinis90.github.io/hugoweb/links/</link>
         <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>

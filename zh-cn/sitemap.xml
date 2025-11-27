@@ -10,6 +10,14 @@
                 />
     <xhtml:link
                 rel="alternate"
+<<<<<<< HEAD
+=======
+                hreflang="ar"
+                href="https://jolinis90.github.io/hugoweb/ar/"
+                />
+    <xhtml:link
+                rel="alternate"
+>>>>>>> 0a4990a43b509cc51e2fc7bda1673dcaaa307025
                 hreflang="zh-cn"
                 href="https://jolinis90.github.io/hugoweb/zh-cn/"
                 />
@@ -22,6 +30,14 @@
                 />
     <xhtml:link
                 rel="alternate"
+<<<<<<< HEAD
+=======
+                hreflang="ar"
+                href="https://jolinis90.github.io/hugoweb/ar/categories/"
+                />
+    <xhtml:link
+                rel="alternate"
+>>>>>>> 0a4990a43b509cc51e2fc7bda1673dcaaa307025
                 hreflang="zh-cn"
                 href="https://jolinis90.github.io/hugoweb/zh-cn/categories/"
                 />
@@ -46,6 +62,14 @@
                 />
     <xhtml:link
                 rel="alternate"
+<<<<<<< HEAD
+=======
+                hreflang="ar"
+                href="https://jolinis90.github.io/hugoweb/ar/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+>>>>>>> 0a4990a43b509cc51e2fc7bda1673dcaaa307025
                 hreflang="zh-cn"
                 href="https://jolinis90.github.io/hugoweb/zh-cn/tags/"
                 />

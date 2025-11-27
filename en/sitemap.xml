@@ -11,6 +11,14 @@
                 />
     <xhtml:link
                 rel="alternate"
+<<<<<<< HEAD
+=======
+                hreflang="ar"
+                href="https://jolinis90.github.io/hugoweb/ar/"
+                />
+    <xhtml:link
+                rel="alternate"
+>>>>>>> 0a4990a43b509cc51e2fc7bda1673dcaaa307025
                 hreflang="en"
                 href="https://jolinis90.github.io/hugoweb/"
                 />
@@ -50,10 +58,13 @@
                 href="https://jolinis90.github.io/hugoweb/about/"
                 />
   </url><url>
+<<<<<<< HEAD
     <loc>https://jolinis90.github.io/hugoweb/p/</loc>
   </url><url>
     <loc>https://jolinis90.github.io/hugoweb/p/</loc>
   </url><url>
+=======
+>>>>>>> 0a4990a43b509cc51e2fc7bda1673dcaaa307025
     <loc>https://jolinis90.github.io/hugoweb/categories/</loc>
     <xhtml:link
                 rel="alternate"
@@ -62,6 +73,14 @@
                 />
     <xhtml:link
                 rel="alternate"
+<<<<<<< HEAD
+=======
+                hreflang="ar"
+                href="https://jolinis90.github.io/hugoweb/ar/categories/"
+                />
+    <xhtml:link
+                rel="alternate"
+>>>>>>> 0a4990a43b509cc51e2fc7bda1673dcaaa307025
                 hreflang="en"
                 href="https://jolinis90.github.io/hugoweb/categories/"
                 />
@@ -78,6 +97,14 @@
                 />
     <xhtml:link
                 rel="alternate"
+<<<<<<< HEAD
+=======
+                hreflang="ar"
+                href="https://jolinis90.github.io/hugoweb/ar/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+>>>>>>> 0a4990a43b509cc51e2fc7bda1673dcaaa307025
                 hreflang="en"
                 href="https://jolinis90.github.io/hugoweb/tags/"
                 />

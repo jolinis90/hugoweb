@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
+<<<<<<< HEAD
         <title>90的博客</title>
         <link>https://jolinis90.github.io/hugoweb/zh-cn/</link>
         <description>Recent content on 90的博客</description>
+=======
+        <title>演示站点</title>
+        <link>https://jolinis90.github.io/hugoweb/zh-cn/</link>
+        <description>Recent content on 演示站点</description>
+>>>>>>> 0a4990a43b509cc51e2fc7bda1673dcaaa307025
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-cn</language>
         <copyright>Example Person</copyright><atom:link href="https://jolinis90.github.io/hugoweb/zh-cn/index.xml" rel="self" type="application/rss+xml" /><item>

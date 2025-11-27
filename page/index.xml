@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
+<<<<<<< HEAD
         <title>Pages on 90&#39;s blog</title>
         <link>https://jolinis90.github.io/hugoweb/page/</link>
         <description>Recent content in Pages on 90&#39;s blog</description>
+=======
+        <title>Pages on Example Site</title>
+        <link>https://jolinis90.github.io/hugoweb/page/</link>
+        <description>Recent content in Pages on Example Site</description>
+>>>>>>> 0a4990a43b509cc51e2fc7bda1673dcaaa307025
         <generator>Hugo -- gohugo.io</generator>
         <language>en</language>
         <copyright>Example Person</copyright>
